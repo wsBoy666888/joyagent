@@ -367,6 +367,10 @@ public class LLM {
             boolean stream,
             int timeout
     ) {
+        System.err.println("askTool 调用模型入参：context="+JSON.toJSONString(context)+",messages="+JSON.toJSONString(messages));
+        System.err.println("askTool 调用模型入参：systemMsgs="+JSON.toJSONString(systemMsgs)+",tools="+JSON.toJSONString(tools));
+        System.err.println("askTool 调用模型入参：toolChoice="+JSON.toJSONString(toolChoice)+",temperature="+temperature);
+        System.err.println("askTool 调用模型入参：stream="+stream+",timeout="+timeout);
         try {
             // 验证 toolChoice
             if (!ToolChoice.isValid(toolChoice)) {

@@ -73,6 +73,14 @@
             <version>1.2.83</version> <!-- 1.x最后稳定版 -->
         </dependency>
 
+        <!-- hutool工具 -->
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-all</artifactId>
+            <version>5.8.35</version>
+        </dependency>
+
+
     </dependencies>
     
     <build>
